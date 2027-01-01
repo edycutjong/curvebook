@@ -14,12 +14,12 @@
     "@solana/web3.js": "^1.98.0",
     "@triton-one/yellowstone-grpc": "1.4.1",
     "bs58": "^6.0.0",
-    "postgres": "^3.4.5",
+    "postgres": "^3.4.12",
     "solami": "0.1.56"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^4.1.11",
-    "tsx": "^4.19.0",
-    "vitest": "^4.1.11"
+    "@vitest/coverage-v8": "^4.1.12",
+    "tsx": "^4.23.16",
+    "vitest": "^4.1.12"
   }
 }
